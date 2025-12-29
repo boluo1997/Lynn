@@ -11,4 +11,9 @@ public class HelloController {
         return "index";
     }
 
+    @RequestMapping("hello2")
+    public String toIndex2() {
+        return "index2";
+    }
+
 }
